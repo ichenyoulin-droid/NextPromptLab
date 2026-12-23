@@ -1,4 +1,4 @@
-// NextPromptLab 0.9.2: native Windows entry manager and launcher.
+// NextPromptLab 0.9.3: native Windows entry manager and launcher.
 #ifndef UNICODE
 #define UNICODE
 #endif
@@ -551,7 +551,7 @@ static int run_window(HINSTANCE instance) {
     DWORD style = WS_OVERLAPPED | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX;
     RECT bounds = { 0, 0, unit(672), unit(294) };
     AdjustWindowRect(&bounds, style, FALSE);
-    HWND window = CreateWindowW(window_class.lpszClassName, L"NextPromptLab 0.9.2", style,
+    HWND window = CreateWindowW(window_class.lpszClassName, L"NextPromptLab 0.9.3", style,
         CW_USEDEFAULT, CW_USEDEFAULT, bounds.right - bounds.left, bounds.bottom - bounds.top,
         NULL, NULL, instance, NULL);
     if (!window) return NPL_IO_ERROR;

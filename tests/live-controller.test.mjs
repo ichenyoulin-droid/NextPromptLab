@@ -103,7 +103,7 @@ test('attaches in the main context, retries editor readiness, and disposes witho
     if (message.method === 'Runtime.evaluate') {
       assert.equal(message.params.contextId, 7);
       if (message.params.expression.includes('runtime-bootstrapped')) {
-        assert.match(message.params.expression, /cockpit-native-predictions-v3/);
+        assert.match(message.params.expression, /cockpit-native-predictions-v4/);
         assert.match(message.params.expression, /__cockpitPredictionRspack/);
         assert.match(message.params.expression, /__cockpitLivePredictions/);
         assert.match(message.params.expression, /__cockpitServiceRspack/);

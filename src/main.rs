@@ -140,7 +140,7 @@ stream_idle_timeout_ms = 10000
 }
 fn main()->ExitCode{
     if env::args().nth(1).as_deref()!=Some("--verify") {
-        println!("NextPromptLab 0.9.2 | --verify: offline Cockpit native-service test only.");
+        println!("NextPromptLab 0.9.3 | --verify: offline Cockpit native-service test only.");
         return ExitCode::SUCCESS
     }
     match check(){

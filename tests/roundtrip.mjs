@@ -56,7 +56,7 @@ try{
   assert.equal(source?.turn.id,turn.id);
   assert.equal(source?.turn.status,'completed');
   const calls=[];
-  let released=0;
+  const released=[];
   const manager={
     getAuthMethod:()=> 'apikey', // synthetic loopback provider configured by the test runner
     getFollowUpContext:()=>({modelProvider}),
@@ -79,7 +79,7 @@ try{
       }
       calls.push(method);
       const rpc=request(method,p,options);
-      Object.defineProperty(rpc,Symbol.dispose,{value(){released++;}});
+      Object.defineProperty(rpc,Symbol.dispose,{value(){released.push(method);}});
       return rpc;
     }
   };
@@ -108,8 +108,9 @@ try{
   assert.equal(hit?.responseId,item.responseId);
   assert.deepEqual(calls,['thread/resume','thread/sample']);
   assert.equal(api.runtime.status().inFlight,0);
-  assert.equal(released,1);
+  assert.deepEqual(released,['thread/resume','thread/sample']);
   api.runtime.dispose();
+  assert.deepEqual(released,['thread/resume','thread/sample']);
   console.log('native-service=proxy resume=1 sample=1 duplicates=0 cache=hit result='+item.text);
 } finally {
   clearTimeout(deadline);
