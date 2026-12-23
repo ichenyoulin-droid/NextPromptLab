@@ -1,0 +1,35 @@
+{
+  "name": "nextpromptlab-cockpit-path",
+  "version": "0.9.2",
+  "description": "One-click Codex launcher and Cockpit-aligned native prediction live adapter",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSES/README.md",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./live-controller.mjs",
+    "./sampler": "./predictions.mjs"
+  },
+  "bin": {
+    "nextpromptlab": "./bin/nextpromptlab.mjs"
+  },
+  "files": [
+    "bin",
+    "runtime/cockpit",
+    "vendor",
+    "windows",
+    "NextPromptLab.exe",
+    "NextPromptLabHost.exe",
+    "compatibility.mjs",
+    "live-controller.mjs",
+    "predictions.mjs",
+    "README.md",
+    "LICENSE",
+    "LICENSES",
+    "CONTRIBUTING.md",
+    "upstream.json"
+  ],
+  "scripts": {
+    "test": "node --test --test-reporter=spec tests/compatibility.test.mjs tests/predictions.test.mjs tests/cockpit-predictions-rpc.test.mjs tests/cockpit-predictions-live.test.mjs tests/cockpit-predictions-rspack.test.mjs tests/live-controller.test.mjs tests/cli.test.mjs"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "runtime": { "moduleId": "348410" },
+  "profiles": [
+    {
+      "id": "codex-26.1215",
+      "roles": {
+        "gate": { "module": "OMIV", "export": "J" },
+        "signal": { "module": "dlg1", "export": "S" },
+        "services": { "module": "GaA7", "export": "appServices" },
+        "managerForHost": { "module": "Dgwo", "export": "V" },
+        "read": { "module": "RxZZ", "export": "C" },
+        "settings": { "module": "B4HU", "export": "W" },
+        "rootScope": { "module": "OWtl", "export": "u" }
+      },
+      "anchors": {
+        "signal": ["\"4290031608\"", "appServices.cumberbatch"],
+        "settings": ["composer-predictions-enabled"]
+      },
+      "startup": null
+    },
+    {
+      "id": "codex-26.1218",
+      "roles": {
+        "gate": { "module": "zEAl", "export": "J" },
+        "signal": { "module": "ppbW", "export": "S" },
+        "services": { "module": "J3me", "export": "appServices" },
+        "managerForHost": { "module": "tR6j", "export": "V" },
+        "read": { "module": "U8qn", "export": "C" },
+        "settings": { "module": "B1S1", "export": "W" },
+        "rootScope": { "module": "K9HU", "export": "u" }
+      },
+      "anchors": {
+        "signal": ["\"4290031608\"", "appServices.cumberbatch"],
+        "settings": ["composer-predictions-enabled"]
+      },
+      "startup": { "rootModule": "yCWC", "entryModule": "CFFJ", "applicationModule": "wkLk" }
+    }
+  ]
+}

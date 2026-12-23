@@ -1,0 +1,39 @@
+# Dependencies and local build products
+node_modules/
+target/
+dist/
+*.exe
+*.pdb
+*.o
+*.obj
+*.dll
+*.ilk
+*.zip
+*.asar
+
+# Local diagnostics, backup data, and release-verification fixtures
+/verification/
+/VERIFICATION.txt
+/DIFF_FILE.patch
+/MODIFIED_FILE.zip
+/ROLLBACK.sh
+*.log
+*.lnk
+*.bak
+*.tmp
+*.dmp
+
+# Credentials and per-user configuration
+.env
+.env.*
+!.env.example
+.codex/
+.auth/
+*.pem
+*.key
+*.pfx
+*.p12
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
